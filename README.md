@@ -23,6 +23,7 @@ Multi-agent orchestration · LLM API integration · Event-driven architecture ·
 - **Portfolio** → [uniruddh.github.io](https://uniruddh.github.io)
 - **LinkedIn** → [in/uniruddh](https://www.linkedin.com/in/uniruddh/)
 - **Stack Overflow** → [uniruddh](https://stackoverflow.com/users/2571277/uniruddh)
+- **X** → [@uniruddh](https://x.com/uniruddh)
 - **Email** → uniruddh@gmail.com
 
 <sub>Most of my recent work lives in private client repositories; the portfolio has the detail.</sub>
