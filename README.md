@@ -1,22 +1,22 @@
 # Aniruddh Bhilvare
 
-**Staff Software Engineer.** Thirteen years across mobile and backend engineering, now building AI-assisted tooling and enterprise applications that help teams move from complex requirements to reliable software.
+**Staff Software Engineer.** I help teams design and deliver multi-tenant SaaS backends, AI-assisted engineering workflows, and reliable enterprise platforms.
 
-My first decade was mobile: Android and iOS, including a SIP/VoIP client for enterprise customers and a connected-vehicle app for Citroën. Since then I've worked mainly on the backend, building multi-tenant SaaS platforms, cloud services, and the engineering practices that keep teams shipping cleanly.
+I bring thirteen years across mobile, backend, and distributed systems. My first decade was mobile: Android and iOS, including a SIP/VoIP client for enterprise customers and a connected-vehicle app for Citroën. Since then I've worked mainly with backend teams, helping turn complex product requirements into maintainable systems, cleaner delivery habits, and software that can keep growing after the first release.
 
 ---
 
-### What I'm working on
+### How I help
 
-- **Enterprise SaaS backends.** Leading backend architecture and delivery across multi-tenant product work, directing a team of up to seven engineers.
-- **AI-assisted developer tooling.** Building workflow automation that helps engineering teams reason about requirements, implementation paths, and delivery quality.
-- **Thinking about:** how to evaluate generated code at scale, and which parts of the software lifecycle genuinely benefit from model-assisted delegation.
+- **SaaS backend architecture.** Multi-tenant systems, API design, data modeling, cloud services, and delivery leadership for complex product builds.
+- **AI-assisted engineering workflows.** Practical tooling that helps teams reason about requirements, implementation paths, review quality, and delivery risk.
+- **Technical leadership.** Architecture reviews, code quality standards, team practices, and product rescue when a system needs a steadier path forward.
 
 ### Stack
 
 `TypeScript` · `Java` · `Kotlin` · `NestJS` · `Spring Boot` · `PostgreSQL` · `Apache Kafka` · `Elasticsearch` · `AWS` · `Docker`
 
-Multi-agent orchestration · LLM API integration · Event-driven architecture · Clean architecture
+Multi-agent orchestration · LLM API integration · Event-driven architecture · Clean architecture · Technical leadership
 
 ### Elsewhere
 
@@ -26,4 +26,4 @@ Multi-agent orchestration · LLM API integration · Event-driven architecture ·
 - **X** → [@uniruddh](https://x.com/uniruddh)
 - **Email** → uniruddh@gmail.com
 
-<sub>Most of my recent work lives in private repositories, so I keep public descriptions intentionally high level.</sub>
+<sub>Most of my recent work lives in private repositories, so public descriptions stay intentionally high level. Happy to discuss architecture, delivery, and leadership patterns in a private conversation.</sub>
