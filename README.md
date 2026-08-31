@@ -14,9 +14,10 @@ I bring thirteen years across mobile, backend, and distributed systems. My first
 
 ### Stack
 
-`TypeScript` · `Java` · `Kotlin` · `NestJS` · `Spring Boot` · `PostgreSQL` · `Apache Kafka` · `Elasticsearch` · `AWS` · `Docker`
-
-Multi-agent orchestration · LLM API integration · Event-driven architecture · Clean architecture · Technical leadership
+**AI:** Agentic AI · Claude · Gemini<br>
+**Backend:** TypeScript · Node.js · NestJS · Java · Spring Boot · PostgreSQL<br>
+**Cloud:** AWS · Lambda · SQS · EventBridge · GitHub Actions<br>
+**Mobile:** Flutter · Android · iOS · SIP/VoIP
 
 ### Elsewhere
 
