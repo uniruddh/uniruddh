@@ -21,9 +21,9 @@ I bring thirteen years across mobile, backend, and distributed systems. My first
 
 ### Elsewhere
 
-- **Portfolio** → [uniruddh.github.io](https://uniruddh.github.io)
+- **Portfolio** → [aniruddhbhilvare.in](https://aniruddhbhilvare.in/)
 - **LinkedIn** → [in/uniruddh](https://www.linkedin.com/in/uniruddh/)
-- **Stack Overflow** → [uniruddh](https://stackoverflow.com/users/2571277/uniruddh)
+- **Stack Overflow** → [uniruddh](https://stackoverflow.com/users/uniruddh)
 - **X** → [@uniruddh](https://x.com/uniruddh)
 - **Email** → uniruddh@gmail.com
 
