@@ -1,30 +1,30 @@
 # Aniruddh Bhilvare
 
-**Staff Software Engineer.** I help teams design and deliver multi-tenant SaaS backends, AI-assisted engineering workflows, and reliable enterprise platforms.
+I’m a Staff Software Engineer at Particle41. I’m building tools to help engineers develop software faster with AI agents, and exploring where AI can improve everyday engineering work. My background is in leading multi-tenant SaaS architecture and delivery.
 
-I bring thirteen years across mobile, backend, and distributed systems. My first decade was mobile: Android and iOS, including a SIP/VoIP client for enterprise customers and a connected-vehicle app for Citroën. Since then I've worked mainly with backend teams, helping turn complex product requirements into maintainable systems, cleaner delivery habits, and software that can keep growing after the first release.
+### What I’m building now
 
----
+I’m building AI-assisted tooling for the steps around coding, from turning requirements into implementation plans to preparing work for review. I’m also exploring where AI can reduce manual work in requirements analysis, code review, and delivery coordination.
 
-### How I help
+### Selected work
 
-- **SaaS backend architecture.** Multi-tenant systems, API design, data modeling, cloud services, and delivery leadership for complex product builds.
-- **AI-assisted engineering workflows.** Practical tooling that helps teams reason about requirements, implementation paths, review quality, and delivery risk.
-- **Technical leadership.** Architecture reviews, code quality standards, team practices, and product rescue when a system needs a steadier path forward.
+- **Particle41** — Led backend architecture and delivery for HOA and restaurant management products, guiding a team of up to seven engineers and setting architecture and test coverage standards.
+- **MyCitroën Connect** — Led Android and iOS development with Tata Elxsi, redesigned iOS authentication to refresh tokens, and authored documentation that passed the Thales security audit.
+
+[Explore selected work on my portfolio](https://aniruddhbhilvare.in/#projects)
+
+I started in Android and iOS development, including enterprise SIP/VoIP, before moving into backend and distributed systems.
 
 ### Stack
 
-**AI:** Agentic AI · Claude · Gemini<br>
 **Backend:** TypeScript · NestJS · Kotlin · Java · Spring Boot · PostgreSQL<br>
 **Cloud:** AWS · Lambda · SQS · EventBridge · GitHub Actions<br>
+**AI tooling:** Claude · Gemini<br>
 **Mobile:** Flutter · Android · iOS · SIP/VoIP
 
 ### Elsewhere
 
-- **Portfolio** → [aniruddhbhilvare.in](https://aniruddhbhilvare.in/)
-- **LinkedIn** → [in/uniruddh](https://www.linkedin.com/in/uniruddh/)
-- **Stack Overflow** → [uniruddh](https://stackoverflow.com/users/uniruddh)
-- **X** → [@uniruddh](https://x.com/uniruddh)
-- **Email** → uniruddh@gmail.com
-
-<sub>Most of my recent work lives in private repositories, so public descriptions stay intentionally high level. Happy to discuss architecture, delivery, and leadership patterns in a private conversation.</sub>
+- [LinkedIn](https://www.linkedin.com/in/uniruddh/)
+- [Stack Overflow](https://stackoverflow.com/users/uniruddh)
+- [X](https://x.com/uniruddh)
+- [Email](mailto:uniruddh@gmail.com)
