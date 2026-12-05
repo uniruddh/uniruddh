@@ -15,7 +15,7 @@ I bring thirteen years across mobile, backend, and distributed systems. My first
 ### Stack
 
 **AI:** Agentic AI · Claude · Gemini<br>
-**Backend:** TypeScript · Node.js · NestJS · Kotlin · Java · Spring Boot · PostgreSQL<br>
+**Backend:** TypeScript · NestJS · Kotlin · Java · Spring Boot · PostgreSQL<br>
 **Cloud:** AWS · Lambda · SQS · EventBridge · GitHub Actions<br>
 **Mobile:** Flutter · Android · iOS · SIP/VoIP
 
